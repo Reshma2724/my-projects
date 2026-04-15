@@ -1,0 +1,227 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi", "Hello", "Hey", "Good morning", "Good afternoon", "Good evening",
+        "What's up", "Howdy", "Greetings", "Hi there", "Hello there", "Hey there"
+      ],
+      "responses": [
+        "Hello! Welcome to the College Assistant. How can I help you today?",
+        "Hi there! I'm your College Assistant. What would you like to know?",
+        "Hey! Happy to help. Ask me anything about the college!"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye", "Goodbye", "See you later", "Take care", "Quit", "Exit",
+        "That's all", "Thanks bye", "I'm done", "Talk later", "See you"
+      ],
+      "responses": [
+        "Goodbye! Have a great day!",
+        "See you later! Don't hesitate to come back if you have more questions.",
+        "Take care! Best of luck with your studies!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks", "Thank you", "That's helpful", "Thanks a lot", "Thank you so much",
+        "Appreciate it", "Cheers", "Many thanks", "Much appreciated", "Great thanks"
+      ],
+      "responses": [
+        "You're welcome! Is there anything else I can help you with?",
+        "Happy to help! Feel free to ask if you need more information.",
+        "Glad I could assist! Any other questions?"
+      ]
+    },
+    {
+      "tag": "admission",
+      "patterns": [
+        "How do I apply for admission?", "What is the admission process?",
+        "When does admission start?", "Admission procedure", "How to get admitted?",
+        "What are the admission requirements?", "Eligibility for admission",
+        "Application process", "How to apply?", "Admission form", "Admission date",
+        "Tell me about admissions", "I want to join this college", "Admission open?"
+      ],
+      "responses": [
+        "Admissions open every year in June. You can apply online through our official website or visit the admissions office. Required documents include 10th & 12th marksheets, transfer certificate, and ID proof.",
+        "The admission process involves: 1) Fill the online application form, 2) Upload required documents, 3) Pay the application fee, 4) Attend the counselling session. Contact admissions@college.edu for more.",
+        "To apply, visit our website and fill the application form. Eligibility varies by department. The admissions office is open Monday to Friday, 9 AM to 4 PM."
+      ]
+    },
+    {
+      "tag": "fees",
+      "patterns": [
+        "What is the fee structure?", "How much is the tuition fee?", "Fee details",
+        "How much does it cost?", "Annual fees", "Semester fees", "Course fees",
+        "Is there a scholarship?", "Fee payment", "Fee deadline", "Hostel fees",
+        "What are the charges?", "How much to pay?", "Fee for engineering"
+      ],
+      "responses": [
+        "The fee structure varies: B.Tech - ₹80,000/year, BCA - ₹45,000/year, MBA - ₹1,20,000/year, B.Sc - ₹35,000/year. Hostel fees are ₹60,000/year. Contact the accounts office for a full breakdown.",
+        "Tuition fees depend on your program. Scholarships are available for merit and economically weaker students. Email finance@college.edu for the complete fee structure and payment options.",
+        "Fee payment can be done online via the student portal or at the accounts office. The deadline is 30 days after the semester begins. Late fees attract a penalty of ₹500/month."
+      ]
+    },
+    {
+      "tag": "courses",
+      "patterns": [
+        "What courses are available?", "List of programs", "What can I study here?",
+        "Departments offered", "Which department should I join?", "Available programs",
+        "Engineering courses", "Science courses", "Management courses", "Arts courses",
+        "What subjects are taught?", "Course duration", "Tell me about courses",
+        "What programs do you offer?", "Which is the best course?"
+      ],
+      "responses": [
+        "We offer: Engineering (B.Tech, M.Tech), Computer Applications (BCA, MCA), Management (BBA, MBA), Science (B.Sc, M.Sc), and Arts (B.A, M.A). UG programs are 3-4 years, PG programs are 2 years.",
+        "Our departments include Computer Science, Electronics, Mechanical, Civil, Business Administration, Mathematics, Physics, Chemistry, and Humanities — each with UG and PG programs.",
+        "Course durations: B.Tech/B.E - 4 years, BCA/BBA/B.Sc/B.A - 3 years, MBA/MCA/M.Tech - 2 years. Visit the academics section on our website for detailed syllabi."
+      ]
+    },
+    {
+      "tag": "exam",
+      "patterns": [
+        "When are the exams?", "Exam schedule", "Exam timetable", "When is the exam?",
+        "Semester exam dates", "Internal exam", "Final exam", "Exam pattern",
+        "How many exams per semester?", "Exam hall ticket", "Exam results",
+        "When are results out?", "How to check results?", "Revaluation process"
+      ],
+      "responses": [
+        "Semester exams are held twice a year — Nov/Dec for Odd semesters and April/May for Even semesters. Internal assessments run throughout the semester. Check the exam portal for the timetable.",
+        "Exam pattern: 2 internal assessments (20 marks each) + 1 end-semester exam (60 marks). Hall tickets are issued 2 weeks before exams via the student portal.",
+        "Results are published within 30 days after exams. Check via the student portal using your registration number. Revaluation requests must be submitted within 15 days of result publication."
+      ]
+    },
+    {
+      "tag": "library",
+      "patterns": [
+        "Library timings", "When is the library open?", "Library hours",
+        "How to borrow books?", "Library membership", "Library rules",
+        "How many books can I borrow?", "Digital library", "Library facilities",
+        "Is library open on Sunday?", "Online library access"
+      ],
+      "responses": [
+        "The library is open Monday to Saturday 8:00 AM - 8:00 PM, and Sundays 10:00 AM - 4:00 PM during exam season.",
+        "Students can borrow up to 3 books for 14 days. Membership is automatic upon enrollment. Fine: ₹2/day for late returns. We also provide access to IEEE, JSTOR, and Springer databases.",
+        "Our library has 50,000+ books, journals, and digital resources. Visit the library desk for your library card. The digital library portal is accessible 24/7 with your student login."
+      ]
+    },
+    {
+      "tag": "hostel",
+      "patterns": [
+        "Is hostel available?", "Hostel facilities", "Hostel rules", "Boys hostel",
+        "Girls hostel", "Hostel admission", "Hostel fees", "Hostel food",
+        "How to apply for hostel?", "Hostel contact", "Room types in hostel",
+        "Is hostel safe?", "Hostel curfew", "Hostel mess"
+      ],
+      "responses": [
+        "Yes! We have separate hostels for boys and girls with Wi-Fi, laundry, mess, and 24/7 security. Apply via the hostel application form at the time of college admission.",
+        "Hostel fees are ₹60,000/year including accommodation and meals. Mess serves breakfast, lunch, and dinner. Curfew is at 10:00 PM. Contact hostel@college.edu for queries.",
+        "Hostels accommodate 500 students with single and double sharing rooms. Apply early as seats fill quickly. Hostel warden contact: +91-9876500001."
+      ]
+    },
+    {
+      "tag": "placement",
+      "patterns": [
+        "Placement details", "Campus placements", "Top recruiters", "Job opportunities",
+        "Placement record", "Average salary package", "How to get placed?",
+        "Placement cell", "Internship opportunities", "Which companies visit campus?",
+        "Highest package", "Placement percentage", "When do placements start?"
+      ],
+      "responses": [
+        "Our placement cell achieves 90%+ placement rate every year. Top recruiters: TCS, Infosys, Wipro, Cognizant, Accenture, Amazon, Google. Average package: ₹4.5 LPA. Highest: ₹18 LPA.",
+        "Placements begin in the final year. Register with the placement cell, attend pre-placement training, and appear for company drives. Contact placementcell@college.edu for details.",
+        "We offer both internship and full-time placement drives. The placement cell organizes mock interviews, resume workshops, and aptitude training year-round. Start preparing from 3rd year!"
+      ]
+    },
+    {
+      "tag": "transport",
+      "patterns": [
+        "Bus facility", "College transport", "Bus routes", "Bus timings",
+        "Is there a college bus?", "Transport facility", "How to reach college?",
+        "Bus pass", "Bus fee", "College bus schedule", "Which areas are covered?"
+      ],
+      "responses": [
+        "We operate buses on 15+ routes across the city. Arrival: 7:30 AM, Departure: 5:30 PM. Bus pass: ₹8,000/year. Register at the transport office.",
+        "Bus routes are listed on the college website. Contact transport@college.edu to check if your area is covered. Buses depart from the main gate.",
+        "Be at your pickup point 5 minutes early. The transport office is open 9 AM - 4 PM on weekdays. Bus fee can be paid along with tuition fees."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "Contact details", "College phone number", "Email address", "How to contact?",
+        "Principal contact", "College address", "Office hours", "Who do I contact?",
+        "Helpline number", "Where is the office?", "Phone number"
+      ],
+      "responses": [
+        "📍 123 College Road, City - 600001 | 📞 +91-9876543210 | 📧 info@college.edu. Office: Mon-Fri, 9 AM - 5 PM.",
+        "Department contacts — Admissions: admissions@college.edu | Exams: examcell@college.edu | Placements: placementcell@college.edu | Finance: finance@college.edu",
+        "Principal's office: principal@college.edu. General helpline: +91-9876543210. Available on working days between 9 AM and 5 PM."
+      ]
+    },
+    {
+      "tag": "clubs",
+      "patterns": [
+        "What clubs are there?", "Extracurricular activities", "Student clubs",
+        "How to join a club?", "Cultural events", "Sports facilities",
+        "Technical clubs", "NSS", "NCC", "College fest", "Annual day",
+        "Sports available", "Is there a coding club?"
+      ],
+      "responses": [
+        "We have 20+ clubs: Coding Club, Robotics, Drama, Music, Dance, Photography, NSS, NCC, and more. Club registration happens every August at the student affairs office.",
+        "Annual fests: 'TechFest' (technical) and 'CulturFest' (cultural). Sports: cricket, basketball, badminton, volleyball, and indoor games. Represent your college and shine!",
+        "Extracurriculars boost personality and your resume. Contact the student affairs office for upcoming events and club schedules."
+      ]
+    },
+    {
+      "tag": "wifi",
+      "patterns": [
+        "Is Wi-Fi available?", "Internet facility", "Wi-Fi password", "Network access",
+        "Campus internet", "Wi-Fi in hostel", "Internet speed", "Wi-Fi login"
+      ],
+      "responses": [
+        "The entire campus — classrooms, library, hostel — has high-speed Wi-Fi 24/7. Access credentials are given during enrollment.",
+        "Campus Wi-Fi runs at 1 Gbps. Login with your student ID and password. Issues? Email it-support@college.edu.",
+        "Wi-Fi is free for all enrolled students. The network is secured and monitored. Misuse is subject to disciplinary action."
+      ]
+    },
+    {
+      "tag": "scholarship",
+      "patterns": [
+        "Scholarship details", "How to get scholarship?", "Merit scholarship",
+        "Is there financial aid?", "Who is eligible for scholarship?",
+        "Scholarship amount", "Government scholarship", "Scholarship deadline"
+      ],
+      "responses": [
+        "We offer merit scholarships for students scoring above 90% in 12th grade — up to 50% tuition fee waiver. Government scholarships (SC/ST/OBC) are also facilitated. Apply within 30 days of admission.",
+        "Scholarship categories: Merit (top 10 ranks), Need-based (income below ₹2.5L/year), and Sports quota. Contact scholarship@college.edu for eligibility and application forms.",
+        "The scholarship application window opens every September. Required documents: marksheets, income certificate, and Aadhar card. Don't miss the deadline!"
+      ]
+    },
+    {
+      "tag": "attendance",
+      "patterns": [
+        "Attendance requirement", "Minimum attendance", "What if attendance is low?",
+        "Attendance policy", "How is attendance tracked?", "Attendance percentage needed",
+        "Can I get exemption?", "Medical leave attendance"
+      ],
+      "responses": [
+        "Minimum attendance required is 75%. Below this, you may be detained from exams. Attendance is tracked digitally via biometric or the student portal.",
+        "Medical exemptions can be applied for at the office with a valid doctor's certificate. Maximum exemption granted is 10% (so effective minimum becomes 65%).",
+        "Check your attendance anytime on the student portal. If attendance drops below 75%, the college will notify your parents. Take it seriously!"
+      ]
+    },
+    {
+      "tag": "unknown",
+      "patterns": [],
+      "responses": [
+        "I'm sorry, I didn't quite understand that. Could you rephrase your question?",
+        "Hmm, I'm not sure about that. Please contact info@college.edu for more details.",
+        "I don't have info on that yet. Try asking about admissions, fees, exams, hostel, placements, or scholarships!"
+      ]
+    }
+  ]
+}
